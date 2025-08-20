@@ -1,0 +1,2 @@
+add_subdirectory(BasicToolsLib)
+add_subdirectory(QtToolsLib)
