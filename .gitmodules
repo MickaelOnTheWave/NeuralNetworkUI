@@ -1,0 +1,9 @@
+[submodule "libs/BasicToolsLib"]
+	path = libs/BasicToolsLib
+	url = git@github.com:MickaelOnTheWave/BasicToolsLib.git
+[submodule "libs/QtToolsLib"]
+	path = libs/QtToolsLib
+	url = git@github.com:MickaelOnTheWave/QtToolsLib.git
+[submodule "libs/fann"]
+	path = libs/fann
+	url = git@github.com:MickaelOnTheWave/fann.git
